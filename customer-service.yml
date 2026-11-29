@@ -2,7 +2,7 @@ spring:
   datasource:
     url: ${CUSTOMER_DB_URL:jdbc:postgresql://localhost:5434/customer_service}
     username: ${DB_USERNAME:ticketflow}
-    password: ${DB_PASSWORD:ticketflow}
+    password: ${DB_PASSWORD:admin1234}
   jpa:
     hibernate: 
       ddl-auto: update
