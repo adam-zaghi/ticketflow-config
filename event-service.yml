@@ -5,10 +5,12 @@ spring:
   datasource:
     url: ${EVENT_DB_URL:jdbc:postgresql://localhost:5433/event}
     username: ${EVENT_DB_USERNAME:ticketflow}
-    password: ${EVENT_DB_PASSWORD:admin1234}
+    password: ${EVENT_DB_PASSWORD}
     driver-class-name: org.postgresql.Driver
+
   flyway:
-    baseline-on-migrate: false
+    enabled: false
+
   jpa:
     open-in-view: false
     hibernate:
@@ -17,6 +19,3 @@ spring:
       hibernate:
         jdbc:
           time_zone: UTC
-
-  flyway:
-    enabled: false
