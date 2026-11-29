@@ -5,7 +5,7 @@ spring:
   datasource:
     url: ${EVENT_DB_URL:jdbc:postgresql://localhost:5433/event}
     username: ${EVENT_DB_USERNAME:ticketflow}
-    password: ${EVENT_DB_PASSWORD}
+    password: ${EVENT_DB_PASSWORD:admin1234}
     driver-class-name: org.postgresql.Driver
   flyway:
     baseline-on-migrate: false
